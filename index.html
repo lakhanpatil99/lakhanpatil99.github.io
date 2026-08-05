@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lakhansing Patil — AI Engineer & Developer</title>
+
+  <!-- SEO Meta -->
+  <meta name="description" content="Portfolio of Lakhansing Patil — Software Engineer specializing in Development, Android Engineering, Generative AI, and Agentic AI. Experience at Bosch, Google, and more." />
+  <meta name="keywords" content="Lakhansing Patil, AI Engineer, Developer, Android Developer, Generative AI, Portfolio" />
+  <meta name="author" content="Lakhansing Patil" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lakhansing Patil — AI Engineer & Developer" />
+  <meta property="og:description" content="Premium portfolio showcasing AI-powered applications, software projects, and cutting-edge software engineering." />
+  <meta property="og:url" content="https://lakhansing.dev" />
+  <meta property="og:image" content="/assets/images/og-image.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Lakhansing Patil — AI Engineer" />
+  <meta name="twitter:description" content="Premium portfolio showcasing AI-powered applications and cutting-edge software engineering." />
+
+  <!-- Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Lakhansing Narsing Patil",
+    "jobTitle": "Software Engineer",
+    "url": "https://lakhansing.dev",
+    "email": "lakhannpatil2211@gmail.com",
+    "sameAs": [
+      "https://linkedin.com/in/lakhansing-patil99",
+      "https://github.com/lakhanpatil99"
+    ]
+  }
+  </script>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- LOADER — AI Boot Sequence                      -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <div id="loader" class="loader" aria-label="Loading">
+    <div class="loader__content">
+      <div class="loader__logo">
+        <span class="loader__logo-bracket">{</span>
+        <span class="loader__logo-text">LP</span>
+        <span class="loader__logo-bracket">}</span>
+      </div>
+      <div class="loader__terminal">
+        <div class="loader__line" data-delay="0">
+          <span class="loader__prefix">▸</span>
+          <span class="loader__text">Initializing Neural Engine...</span>
+        </div>
+        <div class="loader__line" data-delay="400">
+          <span class="loader__prefix">▸</span>
+          <span class="loader__text">Loading AI Modules...</span>
+        </div>
+        <div class="loader__line" data-delay="800">
+          <span class="loader__prefix">▸</span>
+          <span class="loader__text">Compiling Shader Pipeline...</span>
+        </div>
+        <div class="loader__line" data-delay="1200">
+          <span class="loader__prefix">▸</span>
+          <span class="loader__text">Establishing Neural Links...</span>
+        </div>
+        <div class="loader__line" data-delay="1600">
+          <span class="loader__prefix">▸</span>
+          <span class="loader__text loader__text--success">System Initialized ✓</span>
+        </div>
+      </div>
+      <div class="loader__progress">
+        <div class="loader__progress-bar">
+          <div class="loader__progress-fill"></div>
+        </div>
+        <span class="loader__progress-text">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- CUSTOM CURSOR                                  -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <div id="cursor-dot" class="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- NAVIGATION                                     -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar__inner">
+      <a href="#hero" class="navbar__logo" aria-label="Home">
+        <span class="navbar__logo-bracket">{</span>
+        <span class="navbar__logo-text">LP</span>
+        <span class="navbar__logo-bracket">}</span>
+      </a>
+      <div class="navbar__links" id="nav-links">
+        <a href="#about" class="navbar__link" data-magnetic>About</a>
+        <a href="#experience" class="navbar__link" data-magnetic>Experience</a>
+        <a href="#projects" class="navbar__link" data-magnetic>Projects</a>
+        <a href="#skills" class="navbar__link" data-magnetic>Skills</a>
+        <a href="#contact" class="navbar__link" data-magnetic>Contact</a>
+      </div>
+      <a href="/LakhanResume.pdf" download class="navbar__cta" data-magnetic aria-label="Download resume">
+        <span>Resume</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      </a>
+      <button class="navbar__burger" id="nav-burger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu__inner">
+      <a href="#about" class="mobile-menu__link">About</a>
+      <a href="#experience" class="mobile-menu__link">Experience</a>
+      <a href="#projects" class="mobile-menu__link">Projects</a>
+      <a href="#skills" class="mobile-menu__link">Skills</a>
+      <a href="#contact" class="mobile-menu__link">Contact</a>
+      <a href="/LakhanResume.pdf" download class="mobile-menu__cta">Download Resume</a>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- THREE.JS CANVAS                                -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <canvas id="three-canvas" aria-hidden="true"></canvas>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- MAIN CONTENT                                   -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <main id="main-content">
+
+    <!-- ─────────────────────────────────────────── -->
+    <!-- HERO SECTION                                -->
+    <!-- ─────────────────────────────────────────── -->
+    <section id="hero" class="hero section" aria-label="Introduction">
+      <div class="hero__container">
+        <div class="hero__badge">
+          <span class="hero__badge-dot"></span>
+          <span>Available for Opportunities</span>
+        </div>
+        <h1 class="hero__name" data-split>
+          <span class="hero__name-line">Lakhansing</span>
+          <span class="hero__name-line hero__name-line--accent">Patil</span>
+        </h1>
+        <div class="hero__role">
+          <span class="hero__role-static">I'm a&nbsp;</span>
+          <span class="hero__role-dynamic" id="role-text"></span>
+          <span class="hero__role-cursor">|</span>
+        </div>
+        <p class="hero__description">
+          Software Engineer crafting AI-powered applications, scalable systems, and 
+          premium digital experiences. Specialized in Generative AI, Software Development, 
+          and Android Engineering.
+        </p>
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary" data-magnetic>
+            <span>Explore Work</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#contact" class="btn btn--ghost" data-magnetic>
+            <span>Get in Touch</span>
+          </a>
+        </div>
+        <div class="hero__scroll-indicator" aria-hidden="true">
+          <div class="hero__scroll-mouse">
+            <div class="hero__scroll-wheel"></div>
+          </div>
+          <span>Scroll to explore</span>
+        </div>
+      </div>
+      <!-- Floating decorative elements -->
+      <div class="hero__float hero__float--1" aria-hidden="true"></div>
+      <div class="hero__float hero__float--2" aria-hidden="true"></div>
+      <div class="hero__float hero__float--3" aria-hidden="true"></div>
+    </section>
+
+    <!-- ─────────────────────────────────────────── -->
+    <!-- ABOUT SECTION                               -->
+    <!-- ─────────────────────────────────────────── -->
+    <section id="about" class="about section" aria-label="About me">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">01 — About</span>
+          <h2 class="section__title" data-split>About <span class="gradient-text">Me</span></h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__content">
+            <p class="about__text about__text--lead">
+              I'm a Software Engineer passionate about building intelligent, scalable, 
+              and beautifully crafted software solutions.
+            </p>
+            <p class="about__text">
+              With hands-on experience in Software Development, Android Development, and 
+              AI-powered applications, I bring ideas to life using technologies like Java, Python, 
+              React, Node.js, FastAPI, AWS, and Databricks. My work spans from building enterprise 
+              Agentic AI workflows at Bosch to publishing security apps on the Play Store.
+            </p>
+            <p class="about__text">
+              I thrive at the intersection of AI and software engineering — creating systems 
+              that are not just functional, but intelligent, secure, and performant. Strong 
+              foundation in Data Structures & Algorithms, System Design, and Cloud Computing.
+            </p>
+          </div>
+          <div class="about__stats">
+            <div class="stat-card" data-tilt>
+              <span class="stat-card__number" data-count="3">0</span>
+              <span class="stat-card__label">Internships</span>
+              <span class="stat-card__sub">Bosch • Google • Vodafone</span>
+            </div>
+            <div class="stat-card" data-tilt>
+              <span class="stat-card__number" data-count="3">0</span>
+              <span class="stat-card__label">Major Projects</span>
+              <span class="stat-card__sub">AI • Security • Enterprise</span>
+            </div>
+            <div class="stat-card" data-tilt>
+              <span class="stat-card__number" data-count="8.59" data-decimals="2">0</span>
+              <span class="stat-card__label">CGPA</span>
+              <span class="stat-card__sub">B.Tech Computer Engineering</span>
+            </div>
+            <div class="stat-card" data-tilt>
+              <span class="stat-card__number" data-count="10" data-suffix="+">0</span>
+              <span class="stat-card__label">Technologies</span>
+              <span class="stat-card__sub">Languages • Frameworks • Cloud</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────── -->
+    <!-- EXPERIENCE SECTION                          -->
+    <!-- ─────────────────────────────────────────── -->
+    <section id="experience" class="experience section" aria-label="Work Experience">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">02 — Experience</span>
+          <h2 class="section__title" data-split>Work <span class="gradient-text">Experience</span></h2>
+        </div>
+        <div class="timeline">
+
+          <!-- Bosch -->
+          <div class="timeline__item" data-tilt>
+            <div class="timeline__marker">
+              <div class="timeline__dot"></div>
+              <div class="timeline__line"></div>
+            </div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__header">
+                <div class="timeline__company-info">
+                  <div class="timeline__company-logo">
+                    <span>B</span>
+                  </div>
+                  <div>
+                    <h3 class="timeline__role">Gen AI Intern</h3>
+                    <span class="timeline__company">Bosch Pvt. Ltd., Nashik</span>
+                  </div>
+                </div>
+                <span class="timeline__date">Apr 2026 – Jul 2026</span>
+              </div>
+              <div class="timeline__body">
+                <p>Developed Agentic AI workflows using Databricks, automated business processes 
+                using APIs and AI agents, built audit analytics pipelines using SQL and Databricks, 
+                and applied Generative AI and LLMs in manufacturing solutions and quality management.</p>
+                <div class="timeline__tags">
+                  <span class="tag">Agentic AI</span>
+                  <span class="tag">Databricks</span>
+                  <span class="tag">Generative AI</span>
+                  <span class="tag">SQL</span>
+                  <span class="tag">LLMs</span>
+                  <span class="tag">APIs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Google -->
+          <div class="timeline__item" data-tilt>
+            <div class="timeline__marker">
+              <div class="timeline__dot"></div>
+              <div class="timeline__line"></div>
+            </div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__header">
+                <div class="timeline__company-info">
+                  <div class="timeline__company-logo timeline__company-logo--google">
+                    <span>G</span>
+                  </div>
+                  <div>
+                    <h3 class="timeline__role">Frontend Developer Intern (React.js)</h3>
+                    <span class="timeline__company">Google — Virtual Internship (Remote)</span>
+                  </div>
+                </div>
+                <span class="timeline__date">May 2025 – Jul 2025</span>
+              </div>
+              <div class="timeline__body">
+                <p>Worked on integrating and consuming REST APIs within web applications. 
+                Gained practical experience in API testing, data fetching, request handling, 
+                authentication workflows, and JSON data processing. Contributed to developing 
+                responsive user interfaces and optimizing application performance.</p>
+                <div class="timeline__tags">
+                  <span class="tag">React.js</span>
+                  <span class="tag">REST APIs</span>
+                  <span class="tag">JavaScript</span>
+                  <span class="tag">Performance</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vodafone -->
+          <div class="timeline__item" data-tilt>
+            <div class="timeline__marker">
+              <div class="timeline__dot"></div>
+            </div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__header">
+                <div class="timeline__company-info">
+                  <div class="timeline__company-logo timeline__company-logo--vodafone">
+                    <span>V</span>
+                  </div>
+                  <div>
+                    <h3 class="timeline__role">Research Intern</h3>
+                    <span class="timeline__company">Vodafone Idea Foundation — Remote</span>
+                  </div>
+                </div>
+                <span class="timeline__date">Feb 2024 – Mar 2024</span>
+              </div>
+              <div class="timeline__body">
+                <p>Conducted research on emerging technologies and innovation. 
+                Analyzed data and prepared research-based reports.</p>
+                <div class="timeline__tags">
+                  <span class="tag">Research</span>
+                  <span class="tag">Innovation</span>
+                  <span class="tag">Data Analysis</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────── -->
+    <!-- PROJECTS SECTION                            -->
+    <!-- ─────────────────────────────────────────── -->
+    <section id="projects" class="projects section" aria-label="Projects">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">03 — Projects</span>
+          <h2 class="section__title" data-split>Featured <span class="gradient-text">Projects</span></h2>
+          <p class="section__subtitle">Each project is a product — built with precision, powered by AI.</p>
+        </div>
+
+        <div class="projects__grid">
+
+          <!-- AutoNQ AI -->
+          <article class="project-card" data-tilt>
+            <div class="project-card__glow" aria-hidden="true"></div>
+            <div class="project-card__image">
+              <div class="project-card__image-placeholder">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                <span>AutoNQ AI</span>
+              </div>
+              <div class="project-card__overlay">
+                <span class="project-card__featured">Featured Project</span>
+              </div>
+            </div>
+            <div class="project-card__content">
+              <div class="project-card__meta">
+                <span class="project-card__category">AI / Enterprise</span>
+                <span class="project-card__company">@ Bosch</span>
+              </div>
+              <h3 class="project-card__title">AutoNQ AI</h3>
+              <p class="project-card__subtitle">AI-Powered Audit Intelligence Platform</p>
+              <p class="project-card__description">
+                Built an Agentic AI solution using Databricks for audit automation. 
+                Integrated APIs for real-time data processing and AI-driven insights. 
+                Developed AI workflows for intelligent decision-making. Optimized AI workflows 
+                to improve process efficiency, reduce manual effort, and enhance operational productivity.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag tag--sm">Databricks</span>
+                <span class="tag tag--sm">Python</span>
+                <span class="tag tag--sm">SQL</span>
+                <span class="tag tag--sm">LLMs</span>
+                <span class="tag tag--sm">Gen AI</span>
+                <span class="tag tag--sm">APIs</span>
+              </div>
+              <div class="project-card__actions">
+                <span class="btn btn--sm btn--ghost" data-magnetic>
+                  <span>Enterprise Project</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Locklet Pro -->
+          <article class="project-card" data-tilt>
+            <div class="project-card__glow" aria-hidden="true"></div>
+            <div class="project-card__image">
+              <div class="project-card__image-placeholder project-card__image-placeholder--green">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/><circle cx="12" cy="16" r="1"/></svg>
+                <span>Locklet Pro</span>
+              </div>
+              <div class="project-card__overlay">
+                <span class="project-card__featured">On Play Store</span>
+              </div>
+            </div>
+            <div class="project-card__content">
+              <div class="project-card__meta">
+                <span class="project-card__category">Android / Security</span>
+                <span class="project-card__company">Published</span>
+              </div>
+              <h3 class="project-card__title">Locklet Pro</h3>
+              <p class="project-card__subtitle">Android Security & Password Manager</p>
+              <p class="project-card__description">
+                AI-powered Android security app with AES-256 encrypted password & document vault. 
+                Features Lucky AI assistant, OCR auto-fill, premium subscriptions, secure payments, 
+                app lock, Wi-Fi password manager, cloud backup/sync, and advanced authentication.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag tag--sm">Android</span>
+                <span class="tag tag--sm">Java</span>
+                <span class="tag tag--sm">Firebase</span>
+                <span class="tag tag--sm">AES-256</span>
+                <span class="tag tag--sm">ML Kit</span>
+                <span class="tag tag--sm">PostgreSQL</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="#" class="btn btn--sm btn--primary" data-magnetic>
+                  <span>Play Store</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                </a>
+                <a href="https://github.com/lakhanpatil99" target="_blank" rel="noopener" class="btn btn--sm btn--ghost" data-magnetic>
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- RansomShield AI -->
+          <article class="project-card" data-tilt>
+            <div class="project-card__glow" aria-hidden="true"></div>
+            <div class="project-card__image">
+              <div class="project-card__image-placeholder project-card__image-placeholder--red">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+                <span>RansomShield AI</span>
+              </div>
+              <div class="project-card__overlay">
+                <span class="project-card__featured">Featured Project</span>
+              </div>
+            </div>
+            <div class="project-card__content">
+              <div class="project-card__meta">
+                <span class="project-card__category">AI / Cybersecurity</span>
+                <span class="project-card__company">Project Lead</span>
+              </div>
+              <h3 class="project-card__title">RansomShield AI</h3>
+              <p class="project-card__subtitle">Enterprise AI-Powered Ransomware Detection</p>
+              <p class="project-card__description">
+                AI-powered ransomware detection and response platform with real-time endpoint monitoring. 
+                ML-based detection engine using XGBoost for automated threat classification. 
+                Secure Desktop Agent, FastAPI, Supabase, and Dashboard architecture with JWT authentication. 
+                Real-time telemetry, automated incident response, and production-grade security.
+              </p>
+              <div class="project-card__tags">
+                <span class="tag tag--sm">Python</span>
+                <span class="tag tag--sm">FastAPI</span>
+                <span class="tag tag--sm">Next.js</span>
+                <span class="tag tag--sm">XGBoost</span>
+                <span class="tag tag--sm">Supabase</span>
+                <span class="tag tag--sm">WebSockets</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="https://github.com/lakhanpatil99" target="_blank" rel="noopener" class="btn btn--sm btn--primary" data-magnetic>
+                  <span>View Source</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                </a>
+                <span class="btn btn--sm btn--ghost" data-magnetic>
+                  <span>Case Study</span>
+                </span>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────── -->
+    <!-- SKILLS SECTION                              -->
+    <!-- ─────────────────────────────────────────── -->
+    <section id="skills" class="skills section" aria-label="Skills">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">04 — Skills</span>
+          <h2 class="section__title" data-split>Tech <span class="gradient-text">Arsenal</span></h2>
+          <p class="section__subtitle">Technologies I use to turn ideas into reality.</p>
+        </div>
+        <div class="skills__categories">
+          <button class="skills__tab skills__tab--active" data-category="all" data-magnetic>All</button>
+          <button class="skills__tab" data-category="languages" data-magnetic>Languages</button>
+          <button class="skills__tab" data-category="frameworks" data-magnetic>Frameworks</button>
+          <button class="skills__tab" data-category="ai" data-magnetic>AI / ML</button>
+          <button class="skills__tab" data-category="databases" data-magnetic>Databases</button>
+          <button class="skills__tab" data-category="tools" data-magnetic>Tools</button>
+        </div>
+        <div class="skills__grid" id="skills-grid">
+          <!-- Languages -->
+          <div class="skill-chip" data-category="languages" data-tilt>
+            <span class="skill-chip__icon">☕</span>
+            <span class="skill-chip__name">Java</span>
+          </div>
+          <div class="skill-chip" data-category="languages" data-tilt>
+            <span class="skill-chip__icon">🐍</span>
+            <span class="skill-chip__name">Python</span>
+          </div>
+          <div class="skill-chip" data-category="languages" data-tilt>
+            <span class="skill-chip__icon">⚡</span>
+            <span class="skill-chip__name">C++</span>
+          </div>
+          <div class="skill-chip" data-category="languages" data-tilt>
+            <span class="skill-chip__icon">🎯</span>
+            <span class="skill-chip__name">Kotlin</span>
+          </div>
+          <div class="skill-chip" data-category="languages" data-tilt>
+            <span class="skill-chip__icon">✨</span>
+            <span class="skill-chip__name">JavaScript</span>
+          </div>
+          <div class="skill-chip" data-category="languages" data-tilt>
+            <span class="skill-chip__icon">🔷</span>
+            <span class="skill-chip__name">TypeScript</span>
+          </div>
+          <div class="skill-chip" data-category="languages" data-tilt>
+            <span class="skill-chip__icon">🗄️</span>
+            <span class="skill-chip__name">SQL</span>
+          </div>
+          <!-- Frameworks -->
+          <div class="skill-chip" data-category="frameworks" data-tilt>
+            <span class="skill-chip__icon">⚛️</span>
+            <span class="skill-chip__name">React.js</span>
+          </div>
+          <div class="skill-chip" data-category="frameworks" data-tilt>
+            <span class="skill-chip__icon">🔺</span>
+            <span class="skill-chip__name">Next.js</span>
+          </div>
+          <div class="skill-chip" data-category="frameworks" data-tilt>
+            <span class="skill-chip__icon">🟢</span>
+            <span class="skill-chip__name">Node.js</span>
+          </div>
+          <div class="skill-chip" data-category="frameworks" data-tilt>
+            <span class="skill-chip__icon">⚡</span>
+            <span class="skill-chip__name">FastAPI</span>
+          </div>
+          <div class="skill-chip" data-category="frameworks" data-tilt>
+            <span class="skill-chip__icon">📱</span>
+            <span class="skill-chip__name">Android SDK</span>
+          </div>
+          <!-- AI / ML -->
+          <div class="skill-chip" data-category="ai" data-tilt>
+            <span class="skill-chip__icon">🤖</span>
+            <span class="skill-chip__name">Generative AI</span>
+          </div>
+          <div class="skill-chip" data-category="ai" data-tilt>
+            <span class="skill-chip__icon">🧠</span>
+            <span class="skill-chip__name">Agentic AI</span>
+          </div>
+          <div class="skill-chip" data-category="ai" data-tilt>
+            <span class="skill-chip__icon">📊</span>
+            <span class="skill-chip__name">LLMs</span>
+          </div>
+          <div class="skill-chip" data-category="ai" data-tilt>
+            <span class="skill-chip__icon">🔬</span>
+            <span class="skill-chip__name">XGBoost</span>
+          </div>
+          <div class="skill-chip" data-category="ai" data-tilt>
+            <span class="skill-chip__icon">🧱</span>
+            <span class="skill-chip__name">Databricks</span>
+          </div>
+          <div class="skill-chip" data-category="ai" data-tilt>
+            <span class="skill-chip__icon">👁️</span>
+            <span class="skill-chip__name">ML Kit OCR</span>
+          </div>
+          <!-- Databases -->
+          <div class="skill-chip" data-category="databases" data-tilt>
+            <span class="skill-chip__icon">🐘</span>
+            <span class="skill-chip__name">PostgreSQL</span>
+          </div>
+          <div class="skill-chip" data-category="databases" data-tilt>
+            <span class="skill-chip__icon">🍃</span>
+            <span class="skill-chip__name">MongoDB</span>
+          </div>
+          <div class="skill-chip" data-category="databases" data-tilt>
+            <span class="skill-chip__icon">🐬</span>
+            <span class="skill-chip__name">MySQL</span>
+          </div>
+          <div class="skill-chip" data-category="databases" data-tilt>
+            <span class="skill-chip__icon">📦</span>
+            <span class="skill-chip__name">SQLite</span>
+          </div>
+          <div class="skill-chip" data-category="databases" data-tilt>
+            <span class="skill-chip__icon">🔥</span>
+            <span class="skill-chip__name">Firebase</span>
+          </div>
+          <div class="skill-chip" data-category="databases" data-tilt>
+            <span class="skill-chip__icon">⚡</span>
+            <span class="skill-chip__name">Supabase</span>
+          </div>
+          <!-- Tools -->
+          <div class="skill-chip" data-category="tools" data-tilt>
+            <span class="skill-chip__icon">🔀</span>
+            <span class="skill-chip__name">Git & GitHub</span>
+          </div>
+          <div class="skill-chip" data-category="tools" data-tilt>
+            <span class="skill-chip__icon">🐳</span>
+            <span class="skill-chip__name">Docker</span>
+          </div>
+          <div class="skill-chip" data-category="tools" data-tilt>
+            <span class="skill-chip__icon">☁️</span>
+            <span class="skill-chip__name">AWS</span>
+          </div>
+          <div class="skill-chip" data-category="tools" data-tilt>
+            <span class="skill-chip__icon">▲</span>
+            <span class="skill-chip__name">Vercel</span>
+          </div>
+          <div class="skill-chip" data-category="tools" data-tilt>
+            <span class="skill-chip__icon">📮</span>
+            <span class="skill-chip__name">Postman</span>
+          </div>
+          <div class="skill-chip" data-category="tools" data-tilt>
+            <span class="skill-chip__icon">🎨</span>
+            <span class="skill-chip__name">Figma</span>
+          </div>
+          <div class="skill-chip" data-category="tools" data-tilt>
+            <span class="skill-chip__icon">🤖</span>
+            <span class="skill-chip__name">n8n</span>
+          </div>
+        </div>
+        <!-- Core Competencies -->
+        <div class="skills__core">
+          <h3 class="skills__core-title">Core Competencies</h3>
+          <div class="skills__core-grid">
+            <div class="core-chip">DSA</div>
+            <div class="core-chip">OOP</div>
+            <div class="core-chip">System Design</div>
+            <div class="core-chip">REST APIs</div>
+            <div class="core-chip">Microservices</div>
+            <div class="core-chip">JWT Auth</div>
+            <div class="core-chip">CI/CD</div>
+            <div class="core-chip">Agile/Scrum</div>
+            <div class="core-chip">Design Patterns</div>
+            <div class="core-chip">SOLID</div>
+            <div class="core-chip">Multithreading</div>
+            <div class="core-chip">DBMS</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────── -->
+    <!-- LEADERSHIP SECTION                          -->
+    <!-- ─────────────────────────────────────────── -->
+    <section id="leadership" class="leadership section" aria-label="Leadership">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">05 — Leadership</span>
+          <h2 class="section__title" data-split>Leadership & <span class="gradient-text">Impact</span></h2>
+        </div>
+        <div class="leadership__grid">
+          <div class="leader-card glass-card" data-tilt>
+            <div class="leader-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="leader-card__title">Project Lead — RansomShield AI</h3>
+            <p class="leader-card__description">
+              Led the end-to-end development of an enterprise AI-powered ransomware detection 
+              platform, coordinating architecture, backend APIs, AI pipeline, and dashboard integration.
+            </p>
+            <div class="leader-card__tags">
+              <span class="tag tag--sm">Architecture</span>
+              <span class="tag tag--sm">AI Pipeline</span>
+              <span class="tag tag--sm">Team Lead</span>
+            </div>
+          </div>
+          <div class="leader-card glass-card" data-tilt>
+            <div class="leader-card__icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+            </div>
+            <h3 class="leader-card__title">Agentic AI Project Lead — Bosch India</h3>
+            <p class="leader-card__description">
+              Built Agentic AI workflows using Databricks, APIs, SQL, and Generative AI to 
+              automate manufacturing and audit processes during internship at Bosch.
+            </p>
+            <div class="leader-card__tags">
+              <span class="tag tag--sm">Agentic AI</span>
+              <span class="tag tag--sm">Automation</span>
+              <span class="tag tag--sm">Manufacturing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────── -->
+    <!-- EDUCATION SECTION                           -->
+    <!-- ─────────────────────────────────────────── -->
+    <section id="education" class="education section" aria-label="Education">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">06 — Education</span>
+          <h2 class="section__title" data-split>Education</h2>
+        </div>
+        <div class="education__card glass-card" data-tilt>
+          <div class="education__header">
+            <div class="education__degree">
+              <h3>B.Tech, Computer Engineering</h3>
+              <span class="education__school">SITRC, Sandip Foundation, Nashik</span>
+            </div>
+            <div class="education__meta">
+              <span class="education__date">Aug 2023 – 2027</span>
+              <div class="education__cgpa">
+                <span class="education__cgpa-number" data-count="8.59" data-decimals="2">0</span>
+                <span class="education__cgpa-label">/ 10 CGPA</span>
+              </div>
+            </div>
+          </div>
+          <div class="education__coursework">
+            <h4 class="education__coursework-title">Relevant Coursework</h4>
+            <div class="education__coursework-grid">
+              <span class="coursework-chip">Data Structures & Algorithms</span>
+              <span class="coursework-chip">Object-Oriented Programming</span>
+              <span class="coursework-chip">DBMS</span>
+              <span class="coursework-chip">Operating Systems</span>
+              <span class="coursework-chip">Computer Networks</span>
+              <span class="coursework-chip">AI/ML Fundamentals</span>
+              <span class="coursework-chip">Software Engineering</span>
+              <span class="coursework-chip">Web & Mobile Development</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─────────────────────────────────────────── -->
+    <!-- CONTACT SECTION                             -->
+    <!-- ─────────────────────────────────────────── -->
+    <section id="contact" class="contact section" aria-label="Contact">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__label">07 — Contact</span>
+          <h2 class="section__title" data-split>Let's <span class="gradient-text">Connect</span></h2>
+          <p class="section__subtitle">Have a project in mind? Let's build something extraordinary together.</p>
+        </div>
+        <div class="contact__grid">
+          <div class="contact__info">
+            <div class="contact__links">
+              <a href="mailto:lakhannpatil2211@gmail.com" class="contact-link glass-card" data-magnetic>
+                <div class="contact-link__icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4L12 13 2 4"/></svg>
+                </div>
+                <div class="contact-link__text">
+                  <span class="contact-link__label">Email</span>
+                  <span class="contact-link__value">lakhannpatil2211@gmail.com</span>
+                </div>
+                <svg class="contact-link__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+              </a>
+              <a href="https://linkedin.com/in/lakhansing-patil99" target="_blank" rel="noopener" class="contact-link glass-card" data-magnetic>
+                <div class="contact-link__icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </div>
+                <div class="contact-link__text">
+                  <span class="contact-link__label">LinkedIn</span>
+                  <span class="contact-link__value">lakhansing-patil99</span>
+                </div>
+                <svg class="contact-link__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+              </a>
+              <a href="https://github.com/lakhanpatil99" target="_blank" rel="noopener" class="contact-link glass-card" data-magnetic>
+                <div class="contact-link__icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                </div>
+                <div class="contact-link__text">
+                  <span class="contact-link__label">GitHub</span>
+                  <span class="contact-link__value">lakhanpatil99</span>
+                </div>
+                <svg class="contact-link__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+              </a>
+              <a href="tel:+919325490236" class="contact-link glass-card" data-magnetic>
+                <div class="contact-link__icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div class="contact-link__text">
+                  <span class="contact-link__label">Phone</span>
+                  <span class="contact-link__value">+91 93254 90236</span>
+                </div>
+                <svg class="contact-link__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="contact__form-wrapper">
+            <form class="contact__form glass-card" id="contact-form" novalidate>
+              <div class="form-group">
+                <input type="text" id="form-name" class="form-input" placeholder=" " required autocomplete="name" />
+                <label for="form-name" class="form-label">Your Name</label>
+                <div class="form-line"></div>
+              </div>
+              <div class="form-group">
+                <input type="email" id="form-email" class="form-input" placeholder=" " required autocomplete="email" />
+                <label for="form-email" class="form-label">Your Email</label>
+                <div class="form-line"></div>
+              </div>
+              <div class="form-group">
+                <textarea id="form-message" class="form-input form-input--textarea" placeholder=" " required rows="4"></textarea>
+                <label for="form-message" class="form-label">Your Message</label>
+                <div class="form-line"></div>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full" data-magnetic id="form-submit">
+                <span>Send Message</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+              <div class="form-success" id="form-success" aria-hidden="true">
+                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                <p>Message sent successfully!</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════ -->
+  <!-- FOOTER                                         -->
+  <!-- ═══════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__left">
+          <a href="#hero" class="footer__logo">
+            <span class="navbar__logo-bracket">{</span>
+            <span class="navbar__logo-text">LP</span>
+            <span class="navbar__logo-bracket">}</span>
+          </a>
+          <p class="footer__tagline">Building intelligent software, one line at a time.</p>
+        </div>
+        <div class="footer__socials">
+          <a href="https://github.com/lakhanpatil99" target="_blank" rel="noopener" class="footer__social" data-magnetic aria-label="GitHub">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/lakhansing-patil99" target="_blank" rel="noopener" class="footer__social" data-magnetic aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="mailto:lakhannpatil2211@gmail.com" class="footer__social" data-magnetic aria-label="Email">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4L12 13 2 4"/></svg>
+          </a>
+        </div>
+        <button class="footer__top" id="back-to-top" data-magnetic aria-label="Back to top">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>
+        </button>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Lakhansing Patil. Crafted with precision.</p>
+      </div>
+    </div>
+    <!-- Animated wave -->
+    <div class="footer__wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 60" preserveAspectRatio="none">
+        <path d="M0,30 C360,60 720,0 1080,30 C1260,45 1350,15 1440,30 L1440,0 L0,0 Z" fill="rgba(0,212,255,0.03)"/>
+      </svg>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
