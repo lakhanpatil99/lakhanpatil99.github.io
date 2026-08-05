@@ -42,28 +42,31 @@ export class Contact {
   }
 
   submitForm() {
+    const name = document.getElementById('form-name').value;
+    const email = document.getElementById('form-email').value;
+    const message = document.getElementById('form-message').value;
     const btn = document.getElementById('form-submit');
     const originalText = btn.innerHTML;
     
-    // Loading state
+    // Loading feedback
     btn.innerHTML = '<span>Sending...</span>';
     btn.style.opacity = '0.7';
-    btn.style.pointerEvents = 'none';
 
-    // Simulate API call
+    // Since there's no backend, trigger a mailto link
+    const mailtoUrl = `mailto:lakhannpatil2211@gmail.com?subject=Contact from ${encodeURIComponent(name)}&body=${encodeURIComponent("From: " + email + "\n\n" + message)}`;
+    
     setTimeout(() => {
-      this.successMsg.classList.add('form-success--visible');
+      window.location.href = mailtoUrl;
+      
+      this.successMsg.classList.add('form-success--active');
       this.form.reset();
       
-      // Reset button
       btn.innerHTML = originalText;
       btn.style.opacity = '1';
-      btn.style.pointerEvents = 'auto';
 
-      // Hide success message after 5 seconds
       setTimeout(() => {
-        this.successMsg.classList.remove('form-success--visible');
-      }, 5000);
-    }, 1500);
+        this.successMsg.classList.remove('form-success--active');
+      }, 3000);
+    }, 500);
   }
 }
