@@ -149,18 +149,21 @@ export class Animations {
     });
 
     // Leadership cards
-    gsap.from('.leader-card', {
-      scrollTrigger: {
-        trigger: '.leadership__grid',
-        start: 'top 80%',
-        toggleActions: 'play none none reverse',
-      },
-      opacity: 0,
-      y: 40,
-      stagger: 0.2,
-      duration: 0.7,
-      ease: 'power3.out',
-    });
+    gsap.fromTo('.leader-card', 
+      { opacity: 0, y: 40 },
+      {
+        scrollTrigger: {
+          trigger: '.leadership__grid',
+          start: 'top 85%',
+          toggleActions: 'play none none reverse',
+        },
+        opacity: 1,
+        y: 0,
+        stagger: 0.2,
+        duration: 0.7,
+        ease: 'power3.out',
+      }
+    );
 
     // Education card
     gsap.from('.education__card', {
