@@ -150,7 +150,7 @@ export class ThreeScene {
     const nodeMaterial = new THREE.MeshBasicMaterial({
       color: 0x00d4ff,
       transparent: true,
-      opacity: 0.8,
+      opacity: 0.9,
     });
 
     for (let i = 0; i < nodeCount; i++) {
@@ -174,7 +174,7 @@ export class ThreeScene {
     const connectionMaterial = new THREE.LineBasicMaterial({
       color: 0x00d4ff,
       transparent: true,
-      opacity: 0.08,
+      opacity: 0.4,
       blending: THREE.AdditiveBlending,
     });
 
@@ -413,14 +413,10 @@ export class ThreeScene {
     // Scene fades as user scrolls past hero
     const fadeStart = this.height * 0.3;
     const fadeEnd = this.height * 1.5;
-    const opacity = 1 - Math.min(1, Math.max(0, (this.scrollY - fadeStart) / (fadeEnd - fadeStart)));
-    this.scene.traverse((child) => {
-      if (child.material && child !== this.particles) {
-        // Skip particles — they have their own shader
-      }
-    });
-    // Simply scale down the canvas opacity via CSS is more performant
-    this.canvas.style.opacity = Math.max(0.15, opacity);
+    const scrollOpacity = 1 - Math.min(0.6, Math.max(0, (this.scrollY - fadeStart) / (fadeEnd - fadeStart)));
+    
+    // Scale down the canvas opacity via CSS
+    this.canvas.style.opacity = Math.max(0.4, scrollOpacity);
 
     // Update grain time
     if (this.grainPass) {

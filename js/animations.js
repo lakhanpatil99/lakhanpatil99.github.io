@@ -42,6 +42,7 @@ export class Animations {
     }, '-=0.4')
     .to('.hero__role', {
       opacity: 1,
+      y: 0,
       duration: 0.6,
     }, '-=0.5')
     .to('.hero__description', {
@@ -212,8 +213,7 @@ export class Animations {
         end: 'bottom top',
         scrub: 1,
       },
-      y: -100,
-      opacity: 0,
+      y: -150,
       ease: 'none',
     });
 
