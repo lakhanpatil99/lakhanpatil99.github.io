@@ -17,8 +17,11 @@ class App {
   constructor() {
     this.modules = {};
     
-    // Wait for DOM
-    document.addEventListener('DOMContentLoaded', () => this.init());
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', () => this.init());
+    } else {
+      this.init();
+    }
   }
 
   init() {
