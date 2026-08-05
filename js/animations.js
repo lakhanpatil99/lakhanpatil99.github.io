@@ -377,16 +377,11 @@ export class Animations {
     gsap.from('.skill-chip', {
       scrollTrigger: {
         trigger: '.skills__grid',
-        start: 'top 80%',
+        start: 'top 85%',
         toggleActions: 'play none none reverse',
       },
       opacity: 0,
       y: 20,
-      scale: 0.9,
-      stagger: {
-        each: 0.04,
-        from: 'random',
-      },
       duration: 0.5,
       ease: 'power2.out',
     });
